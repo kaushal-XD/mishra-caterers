@@ -1,0 +1,968 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mishra Caterers — Mobile</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'background': '#06210F',
+        'surface': '#0D3019',
+        'surface-alt': '#FBF5E6',
+        'surface-tint': '#1B3622',
+        'primary-gold': '#D9AA45',
+        'gold-light': '#F6D98B',
+        'gold-border': '#987008',
+        'accent-green': '#8BC53F',
+        'accent-green-hover': '#A4D65A',
+        'on-accent-green': '#06210F',
+        'text-on-dark': '#FFFDF5',
+        'text-muted': '#C9D5C4',
+        'text-on-light': '#0B2A16',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'card': '20px',
+        'arch-top': '9999px',
+        'button': '999px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '48px',
+        'page-margin-mobile': '20px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'script': ['"Great Vibes"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'script-lg': ['32px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '400' }],
+        'script-md': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'slide-transition': '450ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'slide-transition': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'slide-transition': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    html[lang="hi"] body {
+      font-family: "Poppins", "Noto Sans Devanagari", sans-serif;
+    }
+    html[lang="hi"] .font-script {
+      font-family: "Playfair Display", "Noto Sans Devanagari", serif;
+      font-style: italic;
+    }
+  </style>
+</head>
+<body class="bg-background text-text-on-dark font-body antialiased selection:bg-accent-green selection:text-on-accent-green">
+  <div class="min-h-[884px] flex flex-col bg-background relative overflow-x-clip" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- STICKY HEADER (76px, deep green, thin gold bottom border) -->
+    <header class="sticky top-0 z-40 h-[76px] bg-background/95 backdrop-blur-md border-b border-primary-gold/30">
+      <div class="h-full px-page-margin-mobile flex items-center justify-between gap-gutter-sm">
+
+        <!-- Left: Gold MC logo with cloche icon, MISHRA CATERERS, small PURE VEG -->
+        <a href="#home" class="flex items-center gap-gutter-sm shrink-0">
+          <div class="w-10 h-10 rounded-full border border-primary-gold/70 bg-surface flex flex-col items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[14px] text-primary-gold -mb-0.5" aria-hidden="true">room_service</span>
+            <span class="font-display text-label-sm text-gold-light leading-none tracking-wider" data-design-text-token="label-sm">MC</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-label-lg text-primary-gold tracking-wide leading-tight" data-design-text-token="label-lg" data-i18n="brand_name">MISHRA CATERERS</span>
+            <span class="font-label text-label-sm text-accent-green tracking-widest uppercase leading-none mt-0.5" data-design-text-token="label-sm" data-i18n="brand_sub">PURE VEG</span>
+          </div>
+        </a>
+
+        <!-- Mobile Right: Language toggle, round call button, and hamburger -->
+        <div class="flex items-center gap-1.5 shrink-0">
+          <div role="group" aria-label="Language toggle" class="inline-flex items-center rounded-button bg-surface border border-primary-gold/40 p-0.5 shrink-0">
+            <button type="button" data-lang-btn="en" aria-pressed="true" class="lang-btn px-2 py-1 rounded-button font-label text-label-sm bg-accent-green text-on-accent-green cursor-pointer">
+              <span data-design-text-token="label-sm">EN</span>
+            </button>
+            <button type="button" data-lang-btn="hi" aria-pressed="false" class="lang-btn px-2 py-1 rounded-button font-label text-label-sm text-gold-light cursor-pointer">
+              <span data-design-text-token="label-sm">हिन्दी</span>
+            </button>
+          </div>
+          <a href="tel:+919960171500" aria-label="Call Mishra Caterers" class="inline-flex items-center justify-center w-9 h-9 rounded-button border border-primary-gold/50 bg-surface text-gold-light hover:bg-surface-tint transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">call</span>
+          </a>
+          <button id="btn-mobile-menu" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer" class="inline-flex items-center justify-center w-9 h-9 rounded-button border border-primary-gold/50 bg-surface text-gold-light hover:bg-surface-tint transition-colors duration-state-change ease-state-change cursor-pointer">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <nav id="mobile-nav-drawer" aria-label="Mobile navigation" hidden class="fixed inset-x-0 top-[76px] z-30 bg-surface border-b border-primary-gold/30 px-page-margin-mobile py-gutter-lg flex flex-col gap-gutter-md">
+      <a href="#home" class="font-label text-label-lg text-gold-light py-1" data-design-text-token="label-lg" data-i18n="nav_home">Home</a>
+      <a href="#services" class="font-label text-label-lg text-text-on-dark py-1" data-design-text-token="label-lg" data-i18n="nav_services">Services</a>
+      <a href="#menu" class="font-label text-label-lg text-text-on-dark py-1" data-design-text-token="label-lg" data-i18n="nav_menu">Menu</a>
+      <a href="#gallery" class="font-label text-label-lg text-text-on-dark py-1" data-design-text-token="label-lg" data-i18n="nav_gallery">Gallery</a>
+      <a href="tel:+919960171500" class="mt-gutter-xs inline-flex items-center justify-center px-gutter-lg py-3 rounded-button bg-accent-green text-on-accent-green font-label text-label-lg">
+        <span data-design-text-token="label-lg" data-i18n="btn_book_now">Book Now</span>
+      </a>
+    </nav>
+
+    <!-- HERO SECTION (Mobile: Photo on top, text below, gradient for readability) -->
+    <main id="home" class="flex-1 flex flex-col justify-between pb-gutter-lg">
+
+      <!-- Top Photo in Arched Gold Frame with Gradient Scrim + Stacked Glass Arrows -->
+      <div class="relative px-page-margin-mobile pt-gutter-md">
+        <div class="relative w-full aspect-[4/3] rounded-t-arch-top rounded-b-card p-1.5 border border-primary-gold/50 bg-surface/40">
+          <div class="relative w-full h-full rounded-t-arch-top rounded-b-card overflow-hidden bg-surface">
+            <img id="hero-slide-img" src="images/image_1.png" alt="Decorated Indian vegetarian wedding buffet with copper chafing dishes" class="w-full h-full object-cover transition-opacity duration-slide-transition ease-slide-transition">
+            <div class="absolute inset-0 bg-gradient-to-t from-background via-background/30 to-transparent pointer-events-none"></div>
+          </div>
+
+          <!-- Two stacked square glass arrow buttons on the right edge -->
+          <div class="absolute right-3 top-1/2 -translate-y-1/2 z-20 flex flex-col gap-gutter-xs">
+            <button id="btn-prev-slide" type="button" aria-label="Previous slide" class="w-9 h-9 rounded-sm bg-background/60 backdrop-blur-md border border-primary-gold/40 text-gold-light flex items-center justify-center cursor-pointer">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">keyboard_arrow_up</span>
+            </button>
+            <button id="btn-next-slide" type="button" aria-label="Next slide" class="w-9 h-9 rounded-sm bg-background/60 backdrop-blur-md border border-primary-gold/40 text-gold-light flex items-center justify-center cursor-pointer">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">keyboard_arrow_down</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Text Content Below Photo (in exact order) -->
+      <div class="px-page-margin-mobile -mt-gutter-md relative z-10 flex flex-col items-start gap-gutter-sm">
+
+        <!-- 1. Pill badge with leaf icon: 100% PURE VEG -->
+        <!-- COMPONENT: badge-status -->
+        <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-md py-1 rounded-button bg-surface-tint border border-accent-green/40 text-accent-green">
+          <span class="material-symbols-outlined text-[15px]" aria-hidden="true">eco</span>
+          <span class="font-label text-label-sm uppercase tracking-wider" data-design-text-token="label-sm" data-i18n="pure_veg_badge">100% PURE VEG</span>
+        </span>
+
+        <!-- 2. Script tagline: Delicious Moments, -->
+        <!-- COMPONENT: typography-script -->
+        <p data-component-id="typography-script" data-component-type="typography" data-component-variant="script" data-design-text-token="script-md" data-i18n="hero_script" class="font-script text-script-md text-gold-light leading-none mt-gutter-xs">Delicious Moments,</p>
+
+        <!-- 3. H1: Perfectly Catered in gold, for Every Occasion in cream -->
+        <!-- COMPONENT: typography-display -->
+        <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-primary-gold text-balance">
+          <span data-i18n="hero_h1_gold">Perfectly Catered</span>
+          <span class="block text-text-on-dark" data-i18n="hero_h1_cream">for Every Occasion</span>
+        </h1>
+
+        <!-- 4. Slide title and one-line description -->
+        <div class="flex flex-col gap-gutter-xs pt-gutter-xs" aria-live="polite">
+          <h2 id="hero-slide-title" class="font-headline text-title-md text-gold-light" data-design-text-token="title-md">
+            01 Weddings
+          </h2>
+          <p id="hero-slide-desc" class="font-body text-body-md text-text-muted text-pretty" data-design-text-token="body-md">
+            Grand wedding feasts, from welcome drinks to desserts.
+          </p>
+        </div>
+
+        <!-- 5. Buttons: green Book Now and gold-outline View Menu -->
+        <div class="grid grid-cols-2 gap-gutter-sm w-full pt-gutter-xs">
+          <!-- COMPONENT: button-primary -->
+          <a href="tel:+919960171500" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-gutter-md py-3 rounded-button bg-accent-green text-on-accent-green hover:bg-accent-green-hover transition-colors duration-state-change ease-state-change cursor-pointer">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg" data-i18n="btn_book_now">Book Now</span>
+          </a>
+
+          <!-- COMPONENT: button-secondary -->
+          <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" onclick="document.getElementById(&#39;menu&#39;) &amp;&amp; document.getElementById(&#39;menu&#39;).scrollIntoView({behavior:&#39;smooth&#39;})" class="inline-flex items-center justify-center px-gutter-md py-3 rounded-button border border-primary-gold text-gold-light bg-transparent hover:bg-primary-gold/10 transition-colors duration-state-change ease-state-change cursor-pointer">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg" data-i18n="btn_view_menu">View Menu</span>
+          </button>
+        </div>
+
+        <!-- 6. Call for Appointment: +91 99601 71500 -->
+        <a href="tel:+919960171500" class="inline-flex items-center gap-gutter-sm pt-gutter-xs text-text-muted">
+          <span class="material-symbols-outlined text-[16px] text-primary-gold" aria-hidden="true">phone_in_talk</span>
+          <span class="font-body text-body-md" data-design-text-token="body-md">
+            <span data-i18n="hero_call_prefix">Call for Appointment:</span> <strong class="font-label text-label-lg text-gold-light tabular-nums">+91 99601 71500</strong>
+          </span>
+        </a>
+      </div>
+
+      <!-- BOTTOM CAROUSEL BAR: Counter "01 / 04" + Horizontally Scrollable Pill Tabs -->
+      <div class="mt-gutter-lg pt-gutter-md border-t border-primary-gold/20 px-page-margin-mobile flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-gutter-xs">
+            <span id="slide-counter" class="font-headline text-title-md text-primary-gold tabular-nums" data-design-text-token="title-md">01</span>
+            <span class="font-body text-body-md text-text-muted tabular-nums" data-design-text-token="body-md">/ 04</span>
+          </div>
+        </div>
+
+        <!-- COMPONENT: tabs-horizontal -->
+        <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="w-full">
+          <div role="tablist" aria-label="Catering showcase slides" class="flex items-center gap-gutter-sm overflow-x-auto no-scrollbar py-1">
+            <button role="tab" data-slide-index="0" aria-selected="true" tabindex="0" class="slide-tab relative overflow-hidden inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-button bg-surface-tint border border-accent-green/50 text-text-on-dark whitespace-nowrap shrink-0 cursor-pointer">
+              <span class="tab-num font-label text-label-sm text-accent-green tabular-nums" data-design-text-token="label-sm">01</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg" data-i18n="tab_01">Weddings</span>
+              <span class="tab-progress absolute bottom-0 left-3 right-3 h-0.5 bg-accent-green rounded-full"></span>
+            </button>
+
+            <button role="tab" data-slide-index="1" aria-selected="false" tabindex="-1" class="slide-tab relative overflow-hidden inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-button bg-surface/60 border border-primary-gold/25 text-text-muted whitespace-nowrap shrink-0 cursor-pointer">
+              <span class="tab-num font-label text-label-sm text-primary-gold tabular-nums" data-design-text-token="label-sm">02</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg" data-i18n="tab_02">Corporate</span>
+              <span class="tab-progress hidden absolute bottom-0 left-3 right-3 h-0.5 bg-accent-green rounded-full"></span>
+            </button>
+
+            <button role="tab" data-slide-index="2" aria-selected="false" tabindex="-1" class="slide-tab relative overflow-hidden inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-button bg-surface/60 border border-primary-gold/25 text-text-muted whitespace-nowrap shrink-0 cursor-pointer">
+              <span class="tab-num font-label text-label-sm text-primary-gold tabular-nums" data-design-text-token="label-sm">03</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg" data-i18n="tab_03">Family Functions</span>
+              <span class="tab-progress hidden absolute bottom-0 left-3 right-3 h-0.5 bg-accent-green rounded-full"></span>
+            </button>
+
+            <button role="tab" data-slide-index="3" aria-selected="false" tabindex="-1" class="slide-tab relative overflow-hidden inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-button bg-surface/60 border border-primary-gold/25 text-text-muted whitespace-nowrap shrink-0 cursor-pointer">
+              <span class="tab-num font-label text-label-sm text-primary-gold tabular-nums" data-design-text-token="label-sm">04</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg" data-i18n="tab_04">Live Counters</span>
+              <span class="tab-progress hidden absolute bottom-0 left-3 right-3 h-0.5 bg-accent-green rounded-full"></span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Floating WhatsApp Button positioned above bottom tabs so it never covers them -->
+      <a href="https://wa.me/919960171500" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp with Mishra Caterers" class="fixed bottom-20 right-4 z-50 w-11 h-11 rounded-full bg-accent-green text-on-accent-green border border-gold-light/60 shadow-lg flex items-center justify-center">
+        <svg viewBox="0 0 24 24" class="w-5 h-5 fill-current" aria-hidden="true">
+          <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.81 14.02c-.25.7-1.45 1.34-2.01 1.42-.52.08-1.18.11-1.91-.12-.44-.14-1.01-.33-1.74-.65-3.06-1.32-5.06-4.41-5.21-4.61-.15-.2-1.24-1.65-1.24-3.15 0-1.5.79-2.24 1.07-2.55.28-.31.61-.39.81-.39.2 0 .41 0 .59.01.19.01.44-.07.69.53.25.6.86 2.09.94 2.24.08.15.13.33.03.53-.1.2-.15.33-.3.51-.15.18-.32.4-.46.54-.15.15-.31.31-.13.62.18.31.79 1.3 1.7 2.11 1.17 1.04 2.15 1.36 2.46 1.51.31.15.49.13.67-.08.18-.2.78-.91.99-1.22.21-.31.41-.26.69-.15.28.1 1.78.84 2.09.99.31.15.51.23.59.36.08.13.08.75-.17 1.45z"></path>
+        </svg>
+      </a>
+
+    </main>
+
+    <!-- 1. TRUST STRIP WITH ICONS -->
+    <section aria-label="Our Promise" class="bg-surface border-y border-primary-gold/25">
+      <div class="px-page-margin-mobile py-gutter-lg">
+        <div class="grid grid-cols-2 gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="w-9 h-9 rounded-full bg-surface-tint border border-primary-gold/40 flex items-center justify-center shrink-0 text-primary-gold">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">eco</span>
+            </span>
+            <span class="font-label text-label-sm text-text-on-dark" data-design-text-token="label-sm" data-i18n="trust_1">100% Pure Veg</span>
+          </div>
+          <div class="flex items-center gap-gutter-sm">
+            <span class="w-9 h-9 rounded-full bg-surface-tint border border-primary-gold/40 flex items-center justify-center shrink-0 text-primary-gold">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">verified</span>
+            </span>
+            <span class="font-label text-label-sm text-text-on-dark" data-design-text-token="label-sm" data-i18n="trust_2">Quality Ingredients</span>
+          </div>
+          <div class="flex items-center gap-gutter-sm">
+            <span class="w-9 h-9 rounded-full bg-surface-tint border border-primary-gold/40 flex items-center justify-center shrink-0 text-primary-gold">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">health_and_safety</span>
+            </span>
+            <span class="font-label text-label-sm text-text-on-dark" data-design-text-token="label-sm" data-i18n="trust_3">Hygienic &amp; Fresh</span>
+          </div>
+          <div class="flex items-center gap-gutter-sm">
+            <span class="w-9 h-9 rounded-full bg-surface-tint border border-primary-gold/40 flex items-center justify-center shrink-0 text-primary-gold">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">groups</span>
+            </span>
+            <span class="font-label text-label-sm text-text-on-dark" data-design-text-token="label-sm" data-i18n="trust_4">Experienced Team</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. OUR SERVICES ON CREAM BACKGROUND (1 column mobile) -->
+    <section id="services" class="bg-surface-alt text-text-on-light py-section">
+      <div class="px-page-margin-mobile">
+        <div class="flex flex-col items-center text-center gap-gutter-xs mb-gutter-xl">
+          <p class="font-script text-script-md text-gold-border leading-none" data-design-text-token="script-md" data-i18n="services_script">Crafted with Care</p>
+          <h2 class="font-display text-display-lg-mobile text-text-on-light" data-design-text-token="display-lg-mobile" data-i18n="services_title">Our Services</h2>
+          <div class="flex items-center gap-gutter-sm w-32 mt-gutter-xs" aria-hidden="true">
+            <span class="h-px flex-1 bg-gold-border/40"></span>
+            <span class="material-symbols-outlined text-[16px] text-gold-border">spa</span>
+            <span class="h-px flex-1 bg-gold-border/40"></span>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 gap-gutter-md">
+          <article class="rounded-card bg-text-on-dark border border-primary-gold/40 p-gutter-lg flex items-start gap-gutter-md">
+            <span class="w-11 h-11 rounded-full bg-surface-alt border border-primary-gold/50 flex items-center justify-center shrink-0 text-gold-border">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">celebration</span>
+            </span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-title-md text-text-on-light" data-design-text-token="title-md" data-i18n="srv_1_t">Wedding Catering</h3>
+              <p class="font-body text-body-md text-text-on-light/80" data-design-text-token="body-md" data-i18n="srv_1_d">Grand multi-day wedding feasts crafted with royal hospitality.</p>
+            </div>
+          </article>
+
+          <article class="rounded-card bg-text-on-dark border border-primary-gold/40 p-gutter-lg flex items-start gap-gutter-md">
+            <span class="w-11 h-11 rounded-full bg-surface-alt border border-primary-gold/50 flex items-center justify-center shrink-0 text-gold-border">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">business_center</span>
+            </span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-title-md text-text-on-light" data-design-text-token="title-md" data-i18n="srv_2_t">Corporate Event Catering</h3>
+              <p class="font-body text-body-md text-text-on-light/80" data-design-text-token="body-md" data-i18n="srv_2_d">Punctual, immaculate service for conferences and office gatherings.</p>
+            </div>
+          </article>
+
+          <article class="rounded-card bg-text-on-dark border border-primary-gold/40 p-gutter-lg flex items-start gap-gutter-md">
+            <span class="w-11 h-11 rounded-full bg-surface-alt border border-primary-gold/50 flex items-center justify-center shrink-0 text-gold-border">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">cake</span>
+            </span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-title-md text-text-on-light" data-design-text-token="title-md" data-i18n="srv_3_t">Birthday &amp; Family Functions</h3>
+              <p class="font-body text-body-md text-text-on-light/80" data-design-text-token="body-md" data-i18n="srv_3_d">Warm, customized spreads for milestones and intimate pujas.</p>
+            </div>
+          </article>
+
+          <article class="rounded-card bg-text-on-dark border border-primary-gold/40 p-gutter-lg flex items-start gap-gutter-md">
+            <span class="w-11 h-11 rounded-full bg-surface-alt border border-primary-gold/50 flex items-center justify-center shrink-0 text-gold-border">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">eco</span>
+            </span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-title-md text-text-on-light" data-design-text-token="title-md" data-i18n="srv_4_t">Pure Vegetarian Catering</h3>
+              <p class="font-body text-body-md text-text-on-light/80" data-design-text-token="body-md" data-i18n="srv_4_d">Strictly 100% vegetarian kitchens with dedicated utensils.</p>
+            </div>
+          </article>
+
+          <article class="rounded-card bg-text-on-dark border border-primary-gold/40 p-gutter-lg flex items-start gap-gutter-md">
+            <span class="w-11 h-11 rounded-full bg-surface-alt border border-primary-gold/50 flex items-center justify-center shrink-0 text-gold-border">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">soup_kitchen</span>
+            </span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-title-md text-text-on-light" data-design-text-token="title-md" data-i18n="srv_5_t">Buffet &amp; Live Food Counters</h3>
+              <p class="font-body text-body-md text-text-on-light/80" data-design-text-token="body-md" data-i18n="srv_5_d">Interactive chaat, dosa, and tawa stations prepared fresh.</p>
+            </div>
+          </article>
+
+          <article class="rounded-card bg-text-on-dark border border-primary-gold/40 p-gutter-lg flex items-start gap-gutter-md">
+            <span class="w-11 h-11 rounded-full bg-surface-alt border border-primary-gold/50 flex items-center justify-center shrink-0 text-gold-border">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu_book</span>
+            </span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-title-md text-text-on-light" data-design-text-token="title-md" data-i18n="srv_6_t">Customized Menu Planning</h3>
+              <p class="font-body text-body-md text-text-on-light/80" data-design-text-token="body-md" data-i18n="srv_6_d">Tailored regional and Pan-Indian menus to suit your guests.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. MENU HIGHLIGHTS ON DEEP GREEN -->
+    <section id="menu" class="bg-background text-text-on-dark py-section border-t border-primary-gold/25">
+      <div class="px-page-margin-mobile">
+        <div class="flex flex-col gap-gutter-xs mb-gutter-lg">
+          <p class="font-script text-script-md text-gold-light leading-none" data-design-text-token="script-md" data-i18n="menu_script">Signature Flavours</p>
+          <h2 class="font-display text-display-lg-mobile text-primary-gold" data-design-text-token="display-lg-mobile" data-i18n="menu_title">Menu Highlights</h2>
+        </div>
+
+        <!-- Category Tabs -->
+        <div role="tablist" aria-label="Menu categories" class="flex items-center gap-gutter-sm overflow-x-auto no-scrollbar pb-gutter-md">
+          <button role="tab" data-menu-tab="starters" aria-selected="true" tabindex="0" class="menu-tab px-gutter-md py-2 rounded-button bg-accent-green text-on-accent-green font-label text-label-lg whitespace-nowrap shrink-0 cursor-pointer">
+            <span data-design-text-token="label-lg" data-i18n="menu_tab_starters">Starters</span>
+          </button>
+          <button role="tab" data-menu-tab="mains" aria-selected="false" tabindex="-1" class="menu-tab px-gutter-md py-2 rounded-button bg-surface border border-primary-gold/30 text-gold-light font-label text-label-lg whitespace-nowrap shrink-0 cursor-pointer">
+            <span data-design-text-token="label-lg" data-i18n="menu_tab_mains">Main Course</span>
+          </button>
+          <button role="tab" data-menu-tab="live" aria-selected="false" tabindex="-1" class="menu-tab px-gutter-md py-2 rounded-button bg-surface border border-primary-gold/30 text-gold-light font-label text-label-lg whitespace-nowrap shrink-0 cursor-pointer">
+            <span data-design-text-token="label-lg" data-i18n="menu_tab_live">Live Counters</span>
+          </button>
+          <button role="tab" data-menu-tab="desserts" aria-selected="false" tabindex="-1" class="menu-tab px-gutter-md py-2 rounded-button bg-surface border border-primary-gold/30 text-gold-light font-label text-label-lg whitespace-nowrap shrink-0 cursor-pointer">
+            <span data-design-text-token="label-lg" data-i18n="menu_tab_desserts">Desserts</span>
+          </button>
+        </div>
+
+        <!-- Panels -->
+        <div id="menu-panel-starters" role="tabpanel" class="menu-panel grid grid-cols-1 gap-gutter-lg">
+          <article class="rounded-card bg-surface border border-primary-gold/30 overflow-hidden flex flex-col">
+            <div class="aspect-[4/3] overflow-hidden bg-surface-tint">
+              <img src="images/image_2.png" alt="Achari Paneer Tikka on a brass platter" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-title-md text-gold-light" data-design-text-token="title-md" data-i18n="dish_1_t">Achari Paneer Tikka</h3>
+              <p class="font-body text-body-md text-text-muted" data-design-text-token="body-md" data-i18n="dish_1_d">Char-grilled cottage cheese marinated in pickled spices and mint.</p>
+            </div>
+          </article>
+          <article class="rounded-card bg-surface border border-primary-gold/30 overflow-hidden flex flex-col">
+            <div class="aspect-[4/3] overflow-hidden bg-surface-tint">
+              <img src="images/image_3.png" alt="Royal Hara Bhara Kabab garnished with cashews" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-title-md text-gold-light" data-design-text-token="title-md" data-i18n="dish_2_t">Royal Hara Bhara Kabab</h3>
+              <p class="font-body text-body-md text-text-muted" data-design-text-token="body-md" data-i18n="dish_2_d">Crisp spinach and green pea medallions stuffed with roasted cashews.</p>
+            </div>
+          </article>
+        </div>
+
+        <div id="menu-panel-mains" role="tabpanel" hidden class="menu-panel grid grid-cols-1 gap-gutter-lg">
+          <article class="rounded-card bg-surface border border-primary-gold/30 overflow-hidden flex flex-col">
+            <div class="aspect-[4/3] overflow-hidden bg-surface-tint">
+              <img src="images/image_4.png" alt="Signature Dal Makhani and Paneer in copper handis" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-title-md text-gold-light" data-design-text-token="title-md" data-i18n="dish_3_t">Signature Dal Makhani &amp; Paneer</h3>
+              <p class="font-body text-body-md text-text-muted" data-design-text-token="body-md" data-i18n="dish_3_d">Slow-simmered black lentils finished with white butter and cream.</p>
+            </div>
+          </article>
+          <article class="rounded-card bg-surface border border-primary-gold/30 overflow-hidden flex flex-col">
+            <div class="aspect-[4/3] overflow-hidden bg-surface-tint">
+              <img src="images/image_5.png" alt="Royal Wedding Thali Spread with dum biryani" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-title-md text-gold-light" data-design-text-token="title-md" data-i18n="dish_4_t">Royal Wedding Thali Spread</h3>
+              <p class="font-body text-body-md text-text-muted" data-design-text-token="body-md" data-i18n="dish_4_d">Saffron dum biryani, seasonal sabzis, and artisanal Indian breads.</p>
+            </div>
+          </article>
+        </div>
+
+        <div id="menu-panel-live" role="tabpanel" hidden class="menu-panel grid grid-cols-1 gap-gutter-lg">
+          <article class="rounded-card bg-surface border border-primary-gold/30 overflow-hidden flex flex-col">
+            <div class="aspect-[4/3] overflow-hidden bg-surface-tint">
+              <img src="images/image_6.png" alt="Banarasi Chaat and Pani Puri live counter" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-title-md text-gold-light" data-design-text-token="title-md" data-i18n="dish_5_t">Banarasi Chaat &amp; Pani Puri</h3>
+              <p class="font-body text-body-md text-text-muted" data-design-text-token="body-md" data-i18n="dish_5_d">Crisp puris, spiced tamarind water, and chilled dahi bhalla.</p>
+            </div>
+          </article>
+          <article class="rounded-card bg-surface border border-primary-gold/30 overflow-hidden flex flex-col">
+            <div class="aspect-[4/3] overflow-hidden bg-surface-tint">
+              <img src="images/image_7.png" alt="Sizzling Tawa Pulao and Pav Bhaji live station" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-title-md text-gold-light" data-design-text-token="title-md" data-i18n="dish_6_t">Sizzling Tawa Pulao &amp; Pav Bhaji</h3>
+              <p class="font-body text-body-md text-text-muted" data-design-text-token="body-md" data-i18n="dish_6_d">Prepared hot to order with aromatic Nagpur-style spice blends.</p>
+            </div>
+          </article>
+        </div>
+
+        <div id="menu-panel-desserts" role="tabpanel" hidden class="menu-panel grid grid-cols-1 gap-gutter-lg">
+          <article class="rounded-card bg-surface border border-primary-gold/30 overflow-hidden flex flex-col">
+            <div class="aspect-[4/3] overflow-hidden bg-surface-tint">
+              <img src="images/image_8.png" alt="Kesar Gulab Jamun and Rabri in brass bowls" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-title-md text-gold-light" data-design-text-token="title-md" data-i18n="dish_7_t">Kesar Gulab Jamun &amp; Rabri</h3>
+              <p class="font-body text-body-md text-text-muted" data-design-text-token="body-md" data-i18n="dish_7_d">Warm khoya dumplings served over saffron-infused thickened milk.</p>
+            </div>
+          </article>
+          <article class="rounded-card bg-surface border border-primary-gold/30 overflow-hidden flex flex-col">
+            <div class="aspect-[4/3] overflow-hidden bg-surface-tint">
+              <img src="images/image_9.png" alt="Chilled Kesar Rasmalai with pistachios" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-title-md text-gold-light" data-design-text-token="title-md" data-i18n="dish_8_t">Chilled Kesar Rasmalai</h3>
+              <p class="font-body text-body-md text-text-muted" data-design-text-token="body-md" data-i18n="dish_8_d">Delicate paneer discs poached in cardamom milk with pistachios.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. GALLERY: MASONRY GRID ON CREAM -->
+    <section id="gallery" class="bg-surface-alt text-text-on-light py-section">
+      <div class="px-page-margin-mobile">
+        <div class="flex flex-col items-center text-center gap-gutter-xs mb-gutter-xl">
+          <p class="font-script text-script-md text-gold-border leading-none" data-design-text-token="script-md" data-i18n="gallery_script">Moments of Hospitality</p>
+          <h2 class="font-display text-display-lg-mobile text-text-on-light" data-design-text-token="display-lg-mobile" data-i18n="gallery_title">Gallery</h2>
+          <div class="flex items-center gap-gutter-sm w-32 mt-gutter-xs" aria-hidden="true">
+            <span class="h-px flex-1 bg-gold-border/40"></span>
+            <span class="material-symbols-outlined text-[16px] text-gold-border">spa</span>
+            <span class="h-px flex-1 bg-gold-border/40"></span>
+          </div>
+        </div>
+
+        <div class="columns-2 gap-gutter-sm space-y-gutter-sm">
+          <figure class="break-inside-avoid rounded-DEFAULT overflow-hidden border border-primary-gold/40 bg-text-on-dark">
+            <img src="images/image_10.png" alt="Decorated pure vegetarian wedding buffet canopy with copper vessels" class="w-full h-auto object-cover block">
+          </figure>
+          <figure class="break-inside-avoid rounded-DEFAULT overflow-hidden border border-primary-gold/40 bg-text-on-dark">
+            <img src="images/image_1.png" alt="Wedding buffet with hammered copper chafing dishes and floral garlands" class="w-full h-auto object-cover block">
+          </figure>
+          <figure class="break-inside-avoid rounded-DEFAULT overflow-hidden border border-primary-gold/40 bg-text-on-dark">
+            <img src="images/image_11.png" alt="Royal Indian wedding dining table setting with brass chargers and candles" class="w-full h-auto object-cover block">
+          </figure>
+          <figure class="break-inside-avoid rounded-DEFAULT overflow-hidden border border-primary-gold/40 bg-text-on-dark">
+            <img src="images/image_12.png" alt="Traditional Indian wedding mithai platter in brass thali" class="w-full h-auto object-cover block">
+          </figure>
+          <figure class="break-inside-avoid rounded-DEFAULT overflow-hidden border border-primary-gold/40 bg-text-on-dark">
+            <img src="images/image_13.png" alt="Festive family dining tables adorned with fresh flowers" class="w-full h-auto object-cover block">
+          </figure>
+          <figure class="break-inside-avoid rounded-DEFAULT overflow-hidden border border-primary-gold/40 bg-text-on-dark">
+            <img src="images/image_5.png" alt="Royal pure vegetarian wedding main course thali spread" class="w-full h-auto object-cover block">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. HOW BOOKING WORKS ON DEEP EMERALD -->
+    <section class="bg-surface text-text-on-dark py-section border-y border-primary-gold/25">
+      <div class="px-page-margin-mobile">
+        <div class="flex flex-col items-center text-center gap-gutter-xs mb-gutter-xl">
+          <p class="font-script text-script-md text-gold-light leading-none" data-design-text-token="script-md" data-i18n="how_script">Simple &amp; Personal</p>
+          <h2 class="font-display text-display-lg-mobile text-primary-gold" data-design-text-token="display-lg-mobile" data-i18n="how_title">How Booking Works</h2>
+        </div>
+
+        <div class="grid grid-cols-1 gap-gutter-md">
+          <div class="rounded-card bg-background border border-primary-gold/30 p-gutter-lg flex items-start gap-gutter-md">
+            <span class="w-10 h-10 rounded-full bg-surface-tint border border-primary-gold/40 flex items-center justify-center shrink-0 text-primary-gold">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">call</span>
+            </span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-title-md text-gold-light" data-design-text-token="title-md" data-i18n="step_1_t">01. Call us</h3>
+              <p class="font-body text-body-md text-text-muted" data-design-text-token="body-md" data-i18n="step_1_d">Share your event date, venue in Nagpur, and guest count.</p>
+            </div>
+          </div>
+
+          <div class="rounded-card bg-background border border-primary-gold/30 p-gutter-lg flex items-start gap-gutter-md">
+            <span class="w-10 h-10 rounded-full bg-surface-tint border border-primary-gold/40 flex items-center justify-center shrink-0 text-primary-gold">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">restaurant_menu</span>
+            </span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-title-md text-gold-light" data-design-text-token="title-md" data-i18n="step_2_t">02. Plan your menu</h3>
+              <p class="font-body text-body-md text-text-muted" data-design-text-token="body-md" data-i18n="step_2_d">Customize starters, main courses, live counters, and mithai.</p>
+            </div>
+          </div>
+
+          <div class="rounded-card bg-background border border-primary-gold/30 p-gutter-lg flex items-start gap-gutter-md">
+            <span class="w-10 h-10 rounded-full bg-surface-tint border border-primary-gold/40 flex items-center justify-center shrink-0 text-primary-gold">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">event_available</span>
+            </span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-title-md text-gold-light" data-design-text-token="title-md" data-i18n="step_3_t">03. Confirm date</h3>
+              <p class="font-body text-body-md text-text-muted" data-design-text-token="body-md" data-i18n="step_3_d">Lock in your celebration schedule and service requirements.</p>
+            </div>
+          </div>
+
+          <div class="rounded-card bg-background border border-primary-gold/30 p-gutter-lg flex items-start gap-gutter-md">
+            <span class="w-10 h-10 rounded-full bg-surface-tint border border-primary-gold/40 flex items-center justify-center shrink-0 text-primary-gold">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">room_service</span>
+            </span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-headline text-title-md text-gold-light" data-design-text-token="title-md" data-i18n="step_4_t">04. We serve</h3>
+              <p class="font-body text-body-md text-text-muted" data-design-text-token="body-md" data-i18n="step_4_d">Our team handles setup, fresh cooking, and warm hospitality.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. ENQUIRY FORM ON CREAM -->
+    
+
+    <!-- 7. FOOTER -->
+    <footer class="bg-background text-text-on-dark border-t border-primary-gold/30 py-section">
+      <div class="px-page-margin-mobile flex flex-col gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-md">
+          <a href="#home" class="flex items-center gap-gutter-sm w-fit">
+            <div class="w-10 h-10 rounded-full border border-primary-gold/70 bg-surface flex flex-col items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[14px] text-primary-gold -mb-0.5" aria-hidden="true">room_service</span>
+              <span class="font-display text-label-sm text-gold-light leading-none tracking-wider" data-design-text-token="label-sm">MC</span>
+            </div>
+            <div class="flex flex-col">
+              <span class="font-headline text-label-lg text-primary-gold tracking-wide leading-tight" data-design-text-token="label-lg" data-i18n="brand_name">MISHRA CATERERS</span>
+              <span class="font-label text-label-sm text-accent-green tracking-widest uppercase leading-none mt-0.5" data-design-text-token="label-sm" data-i18n="brand_sub">PURE VEG</span>
+            </div>
+          </a>
+          <p class="font-script text-script-md text-gold-light" data-design-text-token="script-md" data-i18n="footer_script">We Cater, You Celebrate!</p>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <a href="tel:+919960171500" class="inline-flex items-center gap-gutter-sm font-label text-label-lg text-text-on-dark tabular-nums">
+            <span class="material-symbols-outlined text-[18px] text-primary-gold" aria-hidden="true">call</span>
+            <span data-design-text-token="label-lg">+91 99601 71500</span>
+          </a>
+          <p class="inline-flex items-center gap-gutter-sm font-body text-body-md text-text-muted">
+            <span class="material-symbols-outlined text-[18px] text-primary-gold" aria-hidden="true">location_on</span>
+            <span data-design-text-token="body-md" data-i18n="footer_location">Nagpur, Maharashtra</span>
+          </p>
+        </div>
+
+        <div class="flex flex-wrap gap-gutter-md pt-gutter-md border-t border-primary-gold/20">
+          <a href="#home" class="font-body text-body-md text-text-muted" data-design-text-token="body-md" data-i18n="nav_home">Home</a>
+          <a href="#services" class="font-body text-body-md text-text-muted" data-design-text-token="body-md" data-i18n="nav_services">Services</a>
+          <a href="#menu" class="font-body text-body-md text-text-muted" data-design-text-token="body-md" data-i18n="nav_menu">Menu</a>
+          <a href="#gallery" class="font-body text-body-md text-text-muted" data-design-text-token="body-md" data-i18n="nav_gallery">Gallery</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script data-stitch-original-script="d5606ae4fe8feff0===../../images/slide_weddings.jpg|||2e8d3ade31dbdf63===../../images/slide_corporate.jpg|||cb93f9817660611c===../../images/slide_family.jpg|||41a3508d957d4420===../../images/slide_live_counters.jpg">
+    (function () {
+      var translations = {
+        en: {
+          brand_name: "MISHRA CATERERS",
+          brand_sub: "PURE VEG",
+          nav_home: "Home",
+          nav_services: "Services",
+          nav_menu: "Menu",
+          nav_gallery: "Gallery",
+          btn_book_now: "Book Now",
+          btn_view_menu: "View Menu",
+          pure_veg_badge: "100% PURE VEG",
+          hero_script: "Delicious Moments,",
+          hero_h1_gold: "Perfectly Catered",
+          hero_h1_cream: "for Every Occasion",
+          hero_call_prefix: "Call for Appointment:",
+          tab_01: "Weddings",
+          tab_02: "Corporate",
+          tab_03: "Family Functions",
+          tab_04: "Live Counters",
+          trust_1: "100% Pure Veg",
+          trust_2: "Quality Ingredients",
+          trust_3: "Hygienic & Fresh",
+          trust_4: "Experienced Team",
+          services_script: "Crafted with Care",
+          services_title: "Our Services",
+          srv_1_t: "Wedding Catering",
+          srv_1_d: "Grand multi-day wedding feasts crafted with royal hospitality.",
+          srv_2_t: "Corporate Event Catering",
+          srv_2_d: "Punctual, immaculate service for conferences and office gatherings.",
+          srv_3_t: "Birthday & Family Functions",
+          srv_3_d: "Warm, customized spreads for milestones and intimate pujas.",
+          srv_4_t: "Pure Vegetarian Catering",
+          srv_4_d: "Strictly 100% vegetarian kitchens with dedicated utensils.",
+          srv_5_t: "Buffet & Live Food Counters",
+          srv_5_d: "Interactive chaat, dosa, and tawa stations prepared fresh.",
+          srv_6_t: "Customized Menu Planning",
+          srv_6_d: "Tailored regional and Pan-Indian menus to suit your guests.",
+          menu_script: "Signature Flavours",
+          menu_title: "Menu Highlights",
+          menu_tab_starters: "Starters",
+          menu_tab_mains: "Main Course",
+          menu_tab_live: "Live Counters",
+          menu_tab_desserts: "Desserts",
+          dish_1_t: "Achari Paneer Tikka",
+          dish_1_d: "Char-grilled cottage cheese marinated in pickled spices and mint.",
+          dish_2_t: "Royal Hara Bhara Kabab",
+          dish_2_d: "Crisp spinach and green pea medallions stuffed with roasted cashews.",
+          dish_3_t: "Signature Dal Makhani & Paneer",
+          dish_3_d: "Slow-simmered black lentils finished with white butter and cream.",
+          dish_4_t: "Royal Wedding Thali Spread",
+          dish_4_d: "Saffron dum biryani, seasonal sabzis, and artisanal Indian breads.",
+          dish_5_t: "Banarasi Chaat & Pani Puri",
+          dish_5_d: "Crisp puris, spiced tamarind water, and chilled dahi bhalla.",
+          dish_6_t: "Sizzling Tawa Pulao & Pav Bhaji",
+          dish_6_d: "Prepared hot to order with aromatic Nagpur-style spice blends.",
+          dish_7_t: "Kesar Gulab Jamun & Rabri",
+          dish_7_d: "Warm khoya dumplings served over saffron-infused thickened milk.",
+          dish_8_t: "Chilled Kesar Rasmalai",
+          dish_8_d: "Delicate paneer discs poached in cardamom milk with pistachios.",
+          gallery_script: "Moments of Hospitality",
+          gallery_title: "Gallery",
+          how_script: "Simple & Personal",
+          how_title: "How Booking Works",
+          step_1_t: "01. Call us",
+          step_1_d: "Share your event date, venue in Nagpur, and guest count.",
+          step_2_t: "02. Plan your menu",
+          step_2_d: "Customize starters, main courses, live counters, and mithai.",
+          step_3_t: "03. Confirm date",
+          step_3_d: "Lock in your celebration schedule and service requirements.",
+          step_4_t: "04. We serve",
+          step_4_d: "Our team handles setup, fresh cooking, and warm hospitality.",
+          footer_script: "We Cater, You Celebrate!",
+          footer_location: "Nagpur, Maharashtra"
+        },
+        hi: {
+          brand_name: "मिश्रा केटरर्स",
+          brand_sub: "शुद्ध शाकाहारी",
+          nav_home: "होम",
+          nav_services: "सेवाएँ",
+          nav_menu: "मेनू",
+          nav_gallery: "गैलरी",
+          btn_book_now: "अभी बुक करें",
+          btn_view_menu: "मेनू देखें",
+          pure_veg_badge: "100% शुद्ध शाकाहारी",
+          hero_script: "स्वादिष्ट पल,",
+          hero_h1_gold: "हर अवसर के लिए",
+          hero_h1_cream: "बेहतरीन केटरिंग",
+          hero_call_prefix: "अपॉइंटमेंट के लिए कॉल करें:",
+          tab_01: "विवाह",
+          tab_02: "कॉर्पोरेट",
+          tab_03: "पारिवारिक समारोह",
+          tab_04: "लाइव काउंटर",
+          trust_1: "100% शुद्ध शाकाहारी",
+          trust_2: "उत्तम सामग्री",
+          trust_3: "स्वच्छ और ताज़ा",
+          trust_4: "अनुभवी टीम",
+          services_script: "सस्नेह प्रस्तुत",
+          services_title: "हमारी सेवाएँ",
+          srv_1_t: "विवाह केटरिंग",
+          srv_1_d: "शाही आतिथ्य के साथ भव्य बहु-दिवसीय विवाह दावतें।",
+          srv_2_t: "कॉर्पोरेट इवेंट केटरिंग",
+          srv_2_d: "कॉन्फ़्रेंस और ऑफ़िस आयोजनों के लिए समयबद्ध, सुव्यवस्थित सेवा।",
+          srv_3_t: "जन्मदिन और पारिवारिक समारोह",
+          srv_3_d: "खास अवसरों और पूजा समारोहों के लिए आत्मीय, मनपसंद व्यंजन।",
+          srv_4_t: "शुद्ध शाकाहारी केटरिंग",
+          srv_4_d: "अलग बर्तनों के साथ पूर्णतः 100% शुद्ध शाकाहारी रसोई।",
+          srv_5_t: "बुफ़े और लाइव फ़ूड काउंटर",
+          srv_5_d: "ताज़ा तैयार होने वाले चाट, डोसा और तवा लाइव काउंटर।",
+          srv_6_t: "कस्टमाइज़्ड मेनू प्लानिंग",
+          srv_6_d: "आपके मेहमानों की पसंद के अनुसार क्षेत्रीय और पैन-इंडियन मेनू।",
+          menu_script: "खास स्वाद",
+          menu_title: "मेनू की झलकियाँ",
+          menu_tab_starters: "स्टार्टर्स",
+          menu_tab_mains: "मुख्य व्यंजन",
+          menu_tab_live: "लाइव काउंटर",
+          menu_tab_desserts: "मिठाइयाँ",
+          dish_1_t: "अचारी पनीर टिक्का",
+          dish_1_d: "अचारी मसालों और पुदीने में मैरिनेट किया तंदूरी पनीर।",
+          dish_2_t: "शाही हरा भरा कबाब",
+          dish_2_d: "भुने काजू की स्टफ़िंग के साथ कुरकुरे पालक और मटर के कबाब।",
+          dish_3_t: "सिग्नेचर दाल मखनी और पनीर",
+          dish_3_d: "सफ़ेद मक्खन और क्रीम के साथ धीमी आँच पर पकी काली दाल।",
+          dish_4_t: "शाही वेडिंग थाली",
+          dish_4_d: "केसर दम बिरयानी, मौसमी सब्ज़ियाँ और पारंपरिक भारतीय रोटियाँ।",
+          dish_5_t: "बनारसी चाट और पानी पूरी",
+          dish_5_d: "कुरकुरी पूरी, मसालेदार इमली का पानी और ठंडा दही भल्ला।",
+          dish_6_t: "तवा पुलाव और पाव भाजी",
+          dish_6_d: "नागपुरिया मसालों के साथ ऑर्डर पर गरमागरम तैयार।",
+          dish_7_t: "केसर गुलाब जामुन और रबड़ी",
+          dish_7_d: "केसर युक्त गाढ़ी रबड़ी के साथ गरमागरम खोया गुलाब जामुन।",
+          dish_8_t: "ठंडी केसर रसमलाई",
+          dish_8_d: "इलायची वाले दूध में भीगी, पिस्ता से सजी मुलायम रसमलाई।",
+          gallery_script: "आतिथ्य के पल",
+          gallery_title: "गैलरी",
+          how_script: "सरल और आत्मीय",
+          how_title: "बुकिंग कैसे होती है",
+          step_1_t: "01. कॉल करें",
+          step_1_d: "अपने कार्यक्रम की तारीख, नागपुर में स्थान और मेहमानों की संख्या बताएँ।",
+          step_2_t: "02. मेनू चुनें",
+          step_2_d: "स्टार्टर्स, मुख्य व्यंजन, लाइव काउंटर और मिठाइयाँ अपनी पसंद से तय करें।",
+          step_3_t: "03. तारीख पक्की करें",
+          step_3_d: "अपने समारोह का शेड्यूल और सेवा की आवश्यकताएँ सुनिश्चित करें।",
+          step_4_t: "04. हम सेवा करते हैं",
+          step_4_d: "हमारी टीम सजावट, ताज़ा भोजन और आत्मीय स्वागत का ध्यान रखती है।",
+          footer_script: "हम परोसें, आप जश्न मनाएँ!",
+          footer_location: "नागपुर, महाराष्ट्र"
+        }
+      };
+
+      var menuBtn = document.getElementById("btn-mobile-menu");
+      var drawer = document.getElementById("mobile-nav-drawer");
+      if (menuBtn && drawer) {
+        menuBtn.addEventListener("click", function () {
+          var isHidden = drawer.hasAttribute("hidden");
+          if (isHidden) {
+            drawer.removeAttribute("hidden");
+            menuBtn.setAttribute("aria-expanded", "true");
+          } else {
+            drawer.setAttribute("hidden", "");
+            menuBtn.setAttribute("aria-expanded", "false");
+          }
+        });
+      }
+
+      var slides = [
+        {
+          num: "01",
+          title: { en: "01 Weddings", hi: "01 विवाह समारोह" },
+          desc: {
+            en: "Grand wedding feasts, from welcome drinks to desserts.",
+            hi: "स्वागत पेय से लेकर मिठाइयों तक, भव्य शाही विवाह दावतें।"
+          },
+          img: "https://lh3.googleusercontent.com/aida/ALJJyrBzqTekm-gIJOxTmd3apIDCiubkjmVLj8-M1B2doKQ9bYELrqdr4yU9lVq8Jjw2WucFNH1yMVJWeIctLcQMd0TTLgjoYFQodSb_ueTQX9rv5USQNrmpAGcx5hzhPP7CZ2abIErrb6_ri-s7Pr7owIAPWVkb02SO6Wn-M_o5t9k3tHoS340HSp6wk1t6UZHhFUap60P7G_FjvHUQbmIXrl-hnwzLF8xRRNey01pzdCyYMN3P4YRbejXJ",
+          alt: "Decorated Indian vegetarian wedding buffet with copper chafing dishes"
+        },
+        {
+          num: "02",
+          title: { en: "02 Corporate", hi: "02 कॉर्पोरेट" },
+          desc: {
+            en: "Punctual, neat catering for office events and conferences.",
+            hi: "ऑफ़िस आयोजनों और कॉन्फ़्रेंस के लिए समयबद्ध, स्वच्छ केटरिंग।"
+          },
+          img: "https://lh3.googleusercontent.com/aida/ALJJyrBSNmOIvRCRoWyieuwY73dEVOnSfacm-jpfo-ZzrBN5oJhftpy_DwHZmkanh2qyDLGin0OS1NHPDCYfeKkFX8LTdmTb089haVV6_5txNOdpJSZLaiCvUma6-KSj4eb3Cghy98ckgyf-PT82YmyQzRaRlKFejjc4ZXiUXDLoIzEshPnBUBl0B3oJAaFtw1YAoKruTvo9pvp5R7J-_xKcd6xfnIz_81Xu_1CnO_28ceuNUo_rRGmHH3JB8Q",
+          alt: "Elegant vegetarian corporate catering buffet setup"
+        },
+        {
+          num: "03",
+          title: { en: "03 Family Functions", hi: "03 पारिवारिक समारोह" },
+          desc: {
+            en: "Birthdays and family gatherings with menus made for you.",
+            hi: "जन्मदिन और पारिवारिक मिलन के लिए आपके अनुसार बना मेनू।"
+          },
+          img: "https://lh3.googleusercontent.com/aida/ALJJyrDNsDYouk36TzIFy_XroQxqMVVj4Rt9nE2HSqgu8oIcQ_9WpxUxz0hEsq99nfN5VAjo-JMkIiiz5f9-dAzz9Zx04YZobgwVU6PsDJtMSaH_6wU9iek0EsyrFmx0yLmQDRtW_St8AaKvc7lAxm8xCpzq4oHYYD6i0GLtoEz138GvDFMXEhGuHj4OIh3YuVzGrvlp49cuNoQImMbMp_SqtpyIYpBFPDNiESPdkFvkipGA8zxeqRY",
+          alt: "Festive Indian family dining tables adorned with fresh flowers"
+        },
+        {
+          num: "04",
+          title: { en: "04 Live Counters", hi: "04 लाइव काउंटर" },
+          desc: {
+            en: "Fresh, hot food prepared in front of your guests.",
+            hi: "आपके मेहमानों के सामने ताज़ा और गरमागरम तैयार व्यंजन।"
+          },
+          img: "https://lh3.googleusercontent.com/aida/ALJJyrAk38QRmgpb3m9ZpEVEXxU2gR7m8NghrU2MHXYN-Dlu4KxvlZhs38ZopgotE_yFgbBybr-hi-2gcj-Po9MiLCStdyEM4EcfNrMQ_2b9TYCPaZxEKp6sByXWq8rMo14jZ8idDb9xiVLdcWtEksZUus7voUYNsnCWv8M6hyqieNHpyUOxIFTTbj1EgMjdr3kaVOLvTXn-qaVbyCtu3Vyq7dgoa8U3y1pZeJGgdhI9sg3ABI6_fAQXPnd9k5CW_Q",
+          alt: "Indian chef preparing fresh hot food at a live vegetarian counter"
+        }
+      ];
+
+      var currentLang = document.documentElement.lang === "hi" ? "hi" : "en";
+      var current = 0;
+      var titleEl = document.getElementById("hero-slide-title");
+      var descEl = document.getElementById("hero-slide-desc");
+      var imgEl = document.getElementById("hero-slide-img");
+      var counterEl = document.getElementById("slide-counter");
+      var tabs = Array.prototype.slice.call(document.querySelectorAll(".slide-tab"));
+      var prevBtn = document.getElementById("btn-prev-slide");
+      var nextBtn = document.getElementById("btn-next-slide");
+      var langBtns = Array.prototype.slice.call(document.querySelectorAll(".lang-btn"));
+
+      function renderSlide(idx) {
+        current = (idx + slides.length) % slides.length;
+        var s = slides[current];
+
+        titleEl.textContent = s.title[currentLang];
+        descEl.textContent = s.desc[currentLang];
+        counterEl.textContent = s.num;
+        imgEl.src = s.img;
+        imgEl.alt = s.alt;
+
+        tabs.forEach(function (tab, i) {
+          var isActive = i === current;
+          tab.setAttribute("aria-selected", isActive ? "true" : "false");
+          tab.setAttribute("tabindex", isActive ? "0" : "-1");
+
+          var numSpan = tab.querySelector(".tab-num");
+          var progSpan = tab.querySelector(".tab-progress");
+
+          if (isActive) {
+            tab.classList.remove("bg-surface/60", "border-primary-gold/25", "text-text-muted");
+            tab.classList.add("bg-surface-tint", "border-accent-green/50", "text-text-on-dark");
+            numSpan.classList.remove("text-primary-gold");
+            numSpan.classList.add("text-accent-green");
+            progSpan.classList.remove("hidden");
+          } else {
+            tab.classList.add("bg-surface/60", "border-primary-gold/25", "text-text-muted");
+            tab.classList.remove("bg-surface-tint", "border-accent-green/50", "text-text-on-dark");
+            numSpan.classList.add("text-primary-gold");
+            numSpan.classList.remove("text-accent-green");
+            progSpan.classList.add("hidden");
+          }
+        });
+      }
+
+      function setLanguage(lang) {
+        currentLang = lang === "hi" ? "hi" : "en";
+        document.documentElement.lang = currentLang;
+        var dict = translations[currentLang];
+
+        Array.prototype.slice.call(document.querySelectorAll("[data-i18n]")).forEach(function (el) {
+          var key = el.getAttribute("data-i18n");
+          if (dict[key] !== undefined) {
+            el.textContent = dict[key];
+          }
+        });
+
+        langBtns.forEach(function (btn) {
+          var isSel = btn.getAttribute("data-lang-btn") === currentLang;
+          btn.setAttribute("aria-pressed", isSel ? "true" : "false");
+          if (isSel) {
+            btn.classList.add("bg-accent-green", "text-on-accent-green");
+            btn.classList.remove("text-gold-light");
+          } else {
+            btn.classList.remove("bg-accent-green", "text-on-accent-green");
+            btn.classList.add("text-gold-light");
+          }
+        });
+
+        renderSlide(current);
+      }
+
+      langBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          setLanguage(btn.getAttribute("data-lang-btn"));
+        });
+      });
+
+      tabs.forEach(function (tab, i) {
+        tab.addEventListener("click", function () {
+          renderSlide(i);
+        });
+      });
+
+      prevBtn.addEventListener("click", function () {
+        renderSlide(current - 1);
+      });
+
+      nextBtn.addEventListener("click", function () {
+        renderSlide(current + 1);
+      });
+
+      var menuTabs = Array.prototype.slice.call(document.querySelectorAll(".menu-tab"));
+      var menuPanels = Array.prototype.slice.call(document.querySelectorAll(".menu-panel"));
+
+      menuTabs.forEach(function (tab) {
+        tab.addEventListener("click", function () {
+          var targetKey = tab.getAttribute("data-menu-tab");
+          menuTabs.forEach(function (t) {
+            var active = t === tab;
+            t.setAttribute("aria-selected", active ? "true" : "false");
+            t.setAttribute("tabindex", active ? "0" : "-1");
+            if (active) {
+              t.classList.add("bg-accent-green", "text-on-accent-green");
+              t.classList.remove("bg-surface", "border", "border-primary-gold/30", "text-gold-light");
+            } else {
+              t.classList.remove("bg-accent-green", "text-on-accent-green");
+              t.classList.add("bg-surface", "border", "border-primary-gold/30", "text-gold-light");
+            }
+          });
+          menuPanels.forEach(function (panel) {
+            if (panel.id === "menu-panel-" + targetKey) {
+              panel.removeAttribute("hidden");
+            } else {
+              panel.setAttribute("hidden", "");
+            }
+          });
+        });
+      });
+
+      setLanguage(currentLang);
+    })();
+  </script>
+
+</body></html>

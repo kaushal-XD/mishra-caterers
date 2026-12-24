@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <circle cx="32" cy="32" r="30" fill="#06210F" stroke="#D9AA45" stroke-width="3"/>
+  <circle cx="32" cy="32" r="24" fill="#0D3019" stroke="#D9AA45" stroke-opacity="0.5" stroke-width="1.5"/>
+  <text x="32" y="39" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="22" fill="#F6D98B" letter-spacing="1">MC</text>
+</svg>
