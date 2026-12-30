@@ -42,16 +42,6 @@
       srv_5_d: "Interactive chaat, dosa, and tawa stations prepared fresh.",
       srv_6_t: "Customized Menu Planning",
       srv_6_d: "Tailored regional and Pan-Indian menus to suit your guests.",
-      prio_script: "Our Core Values",
-      prio_title: "Our Priorities",
-      prio_1_t: "Taste",
-      prio_1_d: "Authentic pure vegetarian flavours crafted with hand-picked spices and time-honoured recipes.",
-      prio_2_t: "Hygiene",
-      prio_2_d: "Spotless kitchens, dedicated vegetarian utensils, and fresh ingredients prepared with strict cleanliness.",
-      prio_3_t: "Budget",
-      prio_3_d: "Thoughtfully tailored menu plans designed to deliver generous hospitality within your budget.",
-      prio_4_t: "Professionalism",
-      prio_4_d: "Punctual setup, attentive uniformed service staff, and seamless coordination for every celebration.",
       menu_script: "Signature Flavours",
       menu_title: "Menu Highlights",
       menu_tab_starters: "Starters",
@@ -89,7 +79,110 @@
       footer_script: "We Cater, You Celebrate!",
       footer_wa: "WhatsApp: +91 99601 71500",
       footer_location: "Nagpur, Maharashtra",
-      footer_copy: "Mishra Caterers • 100% Pure Vegetarian Catering • Nagpur"
+      footer_copy: "Mishra Caterers • 100% Pure Vegetarian Catering • Nagpur",
+      wa_notify: "Contact us",
+      full_menu_script: "Complete Selection",
+      full_menu_title: "Full Menu Listing",
+      mc_1: "Starters",
+      mc_2: "Chaat and Live Counter",
+      mc_3: "Main Course (Vegetables)",
+      mc_4: "Dal",
+      mc_5: "Rice",
+      mc_6: "Breads",
+      mc_7: "Savouries",
+      mc_8: "Salads and Pickle",
+      mc_9: "Sweets",
+      mi_1: "Milkshake",
+      mi_2: "Pineapple Shake",
+      mi_3: "Tomato Soup",
+      mi_4: "Hot and Sour Soup",
+      mi_5: "Manchow Soup",
+      mi_6: "Hara Bhara Kabab",
+      mi_7: "Dry Manchurian",
+      mi_8: "Paneer Tikka",
+      mi_9: "Soya Chaap",
+      mi_10: "Veg Cutlet",
+      mi_11: "Crispy Veg",
+      mi_12: "Spring Roll",
+      mi_13: "Aloo Tikki",
+      mi_14: "Papdi Chaat",
+      mi_15: "Sev Puri",
+      mi_16: "Dahi Bhalla",
+      mi_17: "Gujiya Vada",
+      mi_18: "Dahi Kachori",
+      mi_19: "Crispy Veg",
+      mi_20: "Veg Manchurian",
+      mi_21: "Veg Noodles",
+      mi_22: "Pasta",
+      mi_23: "Milk Pasta (White Sauce)",
+      mi_24: "Salted Pasta",
+      mi_25: "Masala Dosa",
+      mi_26: "Paneer Chilla",
+      mi_27: "Aloo Gobi Matar (potato, cauliflower, peas)",
+      mi_28: "Chole Paneer",
+      mi_29: "Matar Paneer",
+      mi_30: "Paneer Masala",
+      mi_31: "Lachha Paneer",
+      mi_32: "Masala Baingan (spiced brinjal)",
+      mi_33: "Masala Bhindi (spiced okra)",
+      mi_34: "Aloo Dum Cashew Curry",
+      mi_35: "Rajma (kidney bean curry)",
+      mi_36: "Veg Kolhapuri",
+      mi_37: "Methi Malai Matar",
+      mi_38: "Mix Veg",
+      mi_39: "Tawa Veg",
+      mi_40: "Dal Fry",
+      mi_41: "Dal Bhaji",
+      mi_42: "Mix Dal Fry",
+      mi_43: "Dal Makhani",
+      mi_44: "Dal Tadka",
+      mi_45: "Plain Rice",
+      mi_46: "Jeera (Cumin) Rice",
+      mi_47: "Veg Pulao",
+      mi_48: "Veg Biryani",
+      mi_49: "Masala Rice",
+      mi_50: "Phulka Roti",
+      mi_51: "Rumali Roti",
+      mi_52: "Tandoori Roti",
+      mi_53: "Butter Naan",
+      mi_54: "Plain Puri",
+      mi_55: "Masala Puri",
+      mi_56: "Methi (Fenugreek) Puri",
+      mi_57: "Palak (Spinach) Puri",
+      mi_58: "Moong Pakoda",
+      mi_59: "Palak (Spinach) Pakoda",
+      mi_60: "Chilli Pakoda",
+      mi_61: "Aloo Bonda",
+      mi_62: "Mini Aloo Bonda",
+      mi_63: "Papad",
+      mi_64: "Onion Pakoda",
+      mi_65: "Disco Papad",
+      mi_66: "Moong Papad",
+      mi_67: "Green Salad",
+      mi_68: "Moth Bean Salad",
+      mi_69: "Macaroni Salad",
+      mi_70: "Pickle",
+      mi_71: "Chhena Tarbooj",
+      mi_72: "Raj Bhog",
+      mi_73: "Rabri Jalebi",
+      mi_74: "Dahi Jalebi",
+      mi_75: "Gajar (Carrot) Halwa",
+      mi_76: "Moong Dal Halwa",
+      mi_77: "Shahi Tukda",
+      mi_78: "Gulab Jamun",
+      mi_79: "Pakiza",
+      mi_80: "Kala Jamun",
+      mi_81: "Coconut Barfi",
+      why_script: "Our Promise",
+      why_title: "Why Choose Us?",
+      why_1_t: "Taste",
+      why_1_d: "Pure vegetarian dishes, made with hand-picked spices and time-honoured recipes, that your guests will remember.",
+      why_2_t: "Hygiene",
+      why_2_d: "Clean kitchens, pure-veg utensils and fresh ingredients, because your guests' health matters to us.",
+      why_3_t: "Budget",
+      why_3_d: "Generous hospitality and menus planned around your budget, with no compromise on taste.",
+      why_4_t: "Professionalism",
+      why_4_d: "On-time setup and courteous, uniformed staff, so you can relax and enjoy your celebration."
     },
     hi: {
       skip_to_content: "मुख्य सामग्री पर जाएँ",
@@ -128,16 +221,6 @@
       srv_5_d: "ताज़ा तैयार होने वाले चाट, डोसा और तवा लाइव काउंटर।",
       srv_6_t: "कस्टमाइज़्ड मेनू प्लानिंग",
       srv_6_d: "आपके मेहमानों की पसंद के अनुसार क्षेत्रीय और पैन-इंडियन मेनू।",
-      prio_script: "हमारे मूल सिद्धांत",
-      prio_title: "हमारी प्राथमिकताएँ",
-      prio_1_t: "स्वाद",
-      prio_1_d: "चुनिंदा मसालों और पारंपरिक व्यंजन विधियों से तैयार प्रामाणिक शुद्ध शाकाहारी स्वाद।",
-      prio_2_t: "स्वच्छता",
-      prio_2_d: "अलग शुद्ध शाकाहारी बर्तनों, स्वच्छ रसोई और ताज़ा सामग्री के साथ पूर्ण स्वच्छता।",
-      prio_3_t: "बजट",
-      prio_3_d: "आपके बजट के अनुरूप बेहतरीन आतिथ्य और मनपसंद मेनू योजनाएँ।",
-      prio_4_t: "व्यावसायिकता",
-      prio_4_d: "समयबद्ध तैयारी, विनम्र सेवा टीम और हर समारोह का सुव्यवस्थित संचालन।",
       menu_script: "खास स्वाद",
       menu_title: "मेनू की झलकियाँ",
       menu_tab_starters: "स्टार्टर्स",
@@ -175,7 +258,110 @@
       footer_script: "हम परोसें, आप जश्न मनाएँ!",
       footer_wa: "व्हाट्सऐप: +91 99601 71500",
       footer_location: "नागपुर, महाराष्ट्र",
-      footer_copy: "मिश्रा केटरर्स • 100% शुद्ध शाकाहारी केटरिंग • नागपुर"
+      footer_copy: "मिश्रा केटरर्स • 100% शुद्ध शाकाहारी केटरिंग • नागपुर",
+      wa_notify: "संपर्क करें",
+      full_menu_script: "संपूर्ण चयन",
+      full_menu_title: "संपूर्ण मेनू सूची",
+      mc_1: "स्टार्टर्स",
+      mc_2: "चाट और लाइव काउंटर",
+      mc_3: "मुख्य व्यंजन (सब्ज़ियाँ)",
+      mc_4: "दाल",
+      mc_5: "चावल",
+      mc_6: "रोटियाँ और पूरियाँ",
+      mc_7: "नमकीन और पकोड़े",
+      mc_8: "सलाद और अचार",
+      mc_9: "मिठाइयाँ",
+      mi_1: "मिल्कशेक",
+      mi_2: "पाइनएप्पल शेक",
+      mi_3: "टमाटर सूप",
+      mi_4: "हॉट एंड सॉर सूप",
+      mi_5: "मनचाऊ सूप",
+      mi_6: "हरा भरा कबाब",
+      mi_7: "ड्राई मंचूरियन",
+      mi_8: "पनीर टिक्का",
+      mi_9: "सोया चाप",
+      mi_10: "वेज कटलेट",
+      mi_11: "क्रिस्पी वेज",
+      mi_12: "स्प्रिंग रोल",
+      mi_13: "आलू टिक्की",
+      mi_14: "पापड़ी चाट",
+      mi_15: "सेव पूरी",
+      mi_16: "दही भल्ला",
+      mi_17: "गुजिया वड़ा",
+      mi_18: "दही कचौड़ी",
+      mi_19: "क्रिस्पी वेज",
+      mi_20: "वेज मंचूरियन",
+      mi_21: "वेज नूडल्स",
+      mi_22: "पास्ता",
+      mi_23: "मिल्क पास्ता (व्हाइट सॉस)",
+      mi_24: "सॉल्टेड पास्ता",
+      mi_25: "मसाला डोसा",
+      mi_26: "पनीर चीला",
+      mi_27: "आलू गोभी मटर",
+      mi_28: "छोले पनीर",
+      mi_29: "मटर पनीर",
+      mi_30: "पनीर मसाला",
+      mi_31: "लच्छा पनीर",
+      mi_32: "मसाला बैंगन",
+      mi_33: "मसाला भिंडी",
+      mi_34: "आलू दम काजू करी",
+      mi_35: "राजमा",
+      mi_36: "वेज कोल्हापुरी",
+      mi_37: "मेथी मलाई मटर",
+      mi_38: "मिक्स वेज",
+      mi_39: "तवा वेज",
+      mi_40: "दाल फ्राई",
+      mi_41: "दाल भाजी",
+      mi_42: "मिक्स दाल फ्राई",
+      mi_43: "दाल मखनी",
+      mi_44: "दाल तड़का",
+      mi_45: "सादा चावल",
+      mi_46: "जीरा राइस",
+      mi_47: "वेज पुलाव",
+      mi_48: "वेज बिरयानी",
+      mi_49: "मसाला राइस",
+      mi_50: "फुल्का रोटी",
+      mi_51: "रुमाली रोटी",
+      mi_52: "तंदूरी रोटी",
+      mi_53: "बटर नान",
+      mi_54: "सादी पूरी",
+      mi_55: "मसाला पूरी",
+      mi_56: "मेथी पूरी",
+      mi_57: "पालक पूरी",
+      mi_58: "मूंग पकोड़ा",
+      mi_59: "पालक पकोड़ा",
+      mi_60: "मिर्ची पकोड़ा",
+      mi_61: "आलू बोंडा",
+      mi_62: "मिनी आलू बोंडा",
+      mi_63: "पापड़",
+      mi_64: "प्याज पकोड़ा",
+      mi_65: "डिस्को पापड़",
+      mi_66: "मूंग पापड़",
+      mi_67: "हरा सलाद",
+      mi_68: "मोठ बीन सलाद",
+      mi_69: "मैकरोनी सलाद",
+      mi_70: "अचार",
+      mi_71: "छेना तरबूज",
+      mi_72: "राजभोग",
+      mi_73: "रबड़ी जलेबी",
+      mi_74: "दही जलेबी",
+      mi_75: "गाजर का हलवा",
+      mi_76: "मूंग दाल हलवा",
+      mi_77: "शाही टुकड़ा",
+      mi_78: "गुलाब जामुन",
+      mi_79: "पाकीज़ा",
+      mi_80: "काला जामुन",
+      mi_81: "नारियल बर्फी",
+      why_script: "हमारा वादा",
+      why_title: "हमें क्यों चुनें?",
+      why_1_t: "स्वाद",
+      why_1_d: "चुनकर लिए गए मसालों और पारंपरिक व्यंजनों से बने शुद्ध शाकाहारी पकवान, जिन्हें आपके मेहमान हमेशा याद रखेंगे।",
+      why_2_t: "स्वच्छता",
+      why_2_d: "साफ़ रसोई, शुद्ध शाकाहारी बर्तन और ताज़ा सामग्री, क्योंकि आपके मेहमानों का स्वास्थ्य हमारे लिए सर्वोपरि है।",
+      why_3_t: "बजट",
+      why_3_d: "स्वाद से बिना किसी समझौते के, आपके बजट के अनुसार उदार आतिथ्य और मेनू की योजना।",
+      why_4_t: "पेशेवर सेवा",
+      why_4_d: "समय पर सेटअप और विनम्र, वर्दीधारी स्टाफ़, ताकि आप निश्चिंत होकर अपने जश्न का आनंद ले सकें।"
     }
   };
 
@@ -479,20 +665,21 @@
     }, { passive: true });
   }
 
-  /* Touch & Pointer Swipe on Hero Frame */
-  if (swipeArea) {
+  /* Touch & Pointer Swipe on Hero */
+  var swipeTarget = document.getElementById("home") || swipeArea;
+  if (swipeTarget) {
     var touchStartX = 0;
     var touchStartY = 0;
     var trackingTouch = false;
 
-    swipeArea.addEventListener("touchstart", function (e) {
-      if (e.touches.length !== 1 || e.target.closest("button")) return;
+    swipeTarget.addEventListener("touchstart", function (e) {
+      if (e.touches.length !== 1 || e.target.closest("a, button")) return;
       touchStartX = e.touches[0].clientX;
       touchStartY = e.touches[0].clientY;
       trackingTouch = true;
     }, { passive: true });
 
-    swipeArea.addEventListener("touchend", function (e) {
+    swipeTarget.addEventListener("touchend", function (e) {
       if (!trackingTouch || !e.changedTouches.length) return;
       trackingTouch = false;
       var dx = e.changedTouches[0].clientX - touchStartX;
@@ -511,12 +698,12 @@
     var pointerStartY = 0;
     var trackingPointer = false;
 
-    swipeArea.addEventListener("dragstart", function (e) {
+    swipeTarget.addEventListener("dragstart", function (e) {
       e.preventDefault();
     });
 
-    swipeArea.addEventListener("pointerdown", function (e) {
-      if (e.pointerType === "touch" || e.button !== 0 || e.target.closest("button")) return;
+    swipeTarget.addEventListener("pointerdown", function (e) {
+      if (e.pointerType === "touch" || e.button !== 0 || e.target.closest("a, button")) return;
       pointerStartX = e.clientX;
       pointerStartY = e.clientY;
       trackingPointer = true;
@@ -552,6 +739,7 @@
     if (prefersReducedMotion) {
       stopAutoplayLoop();
       updateProgressVisual(1);
+      runWaTypewriter();
     } else {
       elapsedMs = 0;
       startAutoplayLoop();
@@ -605,6 +793,39 @@
     });
   });
 
+  /* WhatsApp Booking Links & Notification Typewriter */
+  var waMessages = {
+    en: "Hello Mishra Caterers, I am interested in booking you for catering services.",
+    hi: "नमस्ते मिश्रा केटरर्स, मैं आपकी केटरिंग सेवाएँ बुक करने में रुचि रखता/रखती हूँ।"
+  };
+  var waBookingLinks = Array.prototype.slice.call(document.querySelectorAll("[data-wa-booking]"));
+  var waNotifyEl = document.getElementById("wa-notify-text");
+  var waTypeTimer = null;
+
+  function runWaTypewriter() {
+    if (!waNotifyEl) return;
+    var fullText = translations[currentLang].wa_notify || "Contact us";
+    if (waTypeTimer) {
+      window.clearInterval(waTypeTimer);
+      waTypeTimer = null;
+    }
+    if (prefersReducedMotion || isPageHidden) {
+      waNotifyEl.textContent = fullText;
+      return;
+    }
+    var chars = Array.from(fullText);
+    var idx = 0;
+    waNotifyEl.textContent = "";
+    waTypeTimer = window.setInterval(function () {
+      idx += 1;
+      waNotifyEl.textContent = chars.slice(0, idx).join("");
+      if (idx >= chars.length) {
+        window.clearInterval(waTypeTimer);
+        waTypeTimer = null;
+      }
+    }, 90);
+  }
+
   /* Language Toggle */
   var langBtns = Array.prototype.slice.call(document.querySelectorAll(".lang-btn"));
 
@@ -613,11 +834,21 @@
     document.documentElement.lang = currentLang;
     var dict = translations[currentLang];
 
+    if (waTypeTimer) {
+      window.clearInterval(waTypeTimer);
+      waTypeTimer = null;
+    }
+
     Array.prototype.slice.call(document.querySelectorAll("[data-i18n]")).forEach(function (el) {
       var key = el.getAttribute("data-i18n");
       if (dict[key] !== undefined) {
         el.textContent = dict[key];
       }
+    });
+
+    var waHref = "https://wa.me/919960171500?text=" + encodeURIComponent(waMessages[currentLang]);
+    waBookingLinks.forEach(function (link) {
+      link.setAttribute("href", waHref);
     });
 
     langBtns.forEach(function (btn) {
@@ -639,4 +870,8 @@
   setLanguage("en");
   renderSlide(0, true);
   startAutoplayLoop();
+  window.setTimeout(function () {
+    runWaTypewriter();
+    window.setInterval(runWaTypewriter, 4500);
+  }, 1400);
 })();
