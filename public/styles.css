@@ -274,24 +274,25 @@ textarea {
 
 @media (max-width: 419px) {
   .site-header .container {
-    padding-inline: 12px;
+    padding-inline: 10px;
   }
 
   .brand-link {
-    gap: 6px;
+    gap: 5px;
   }
 
   .brand-logo {
-    width: 36px;
-    height: 36px;
+    width: 34px;
+    height: 34px;
   }
 
   .brand-name {
-    font-size: 12px;
+    font-size: 11.5px;
+    letter-spacing: 0.02em;
   }
 
   .brand-sub {
-    font-size: 10px;
+    font-size: 9.5px;
   }
 
   .header-actions {
@@ -299,13 +300,13 @@ textarea {
   }
 
   .lang-btn {
-    padding: 4px 6px;
+    padding: 3px 6px;
     font-size: 11px;
   }
 
   .icon-btn {
-    width: 32px;
-    height: 32px;
+    width: 30px;
+    height: 30px;
   }
 }
 
@@ -462,12 +463,13 @@ textarea {
 /* Hero Section */
 .hero-section {
   position: relative;
-  min-height: 560px;
+  min-height: calc(100vh - var(--header-height));
+  min-height: calc(100svh - var(--header-height));
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
-  padding-top: 112px;
-  padding-bottom: var(--gutter-xl);
+  padding-top: clamp(48px, 10svh, 96px);
+  padding-bottom: 72px;
   overflow: hidden;
   touch-action: pan-y;
 }
@@ -636,6 +638,7 @@ textarea {
 
 .hero-slide-desc {
   margin: 0;
+  min-height: 44px;
   font-size: 14px;
   line-height: 22px;
   letter-spacing: 0.1px;
@@ -863,6 +866,7 @@ textarea {
   }
 
   .hero-slide-desc {
+    min-height: 52px;
     font-size: 16px;
     line-height: 26px;
   }
